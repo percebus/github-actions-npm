@@ -4,21 +4,16 @@
   "main": "index.js",
   "scripts": {
     "echo": "echo 'node/sub-package'",
-    "_prettier": "prettier .",
+    "_prettier": "npx prettier@latest .",
     "prettier:write": "npm run _prettier -- --write",
     "prettier:check": "npm run _prettier -- --check",
-    "jest:ci": "jest --ci",
-    "jest:ci:unit": "npm run jest:ci -- unit.spec.js",
     "lint": "npm run prettier:check",
-    "style": "npm run prettier:write",
-    "poststyle": "npm run lint",
+    "format": "npm run prettier:write",
+    "postformat": "npm run lint",
     "pretest": "npm run lint",
     "test": "exit 0"
   },
   "author": "",
   "license": "SEE LICENSE IN LICENSE.md",
-  "description": "",
-  "devDependencies": {
-    "prettier": "^3.10.1"
-  }
+  "description": ""
 }

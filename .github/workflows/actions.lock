@@ -3,27 +3,11 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/always.yml': []
-    '.github/workflows/audit.yml':
-        - 'percebus/github-actions-common@main'
-        - 'percebus/github-actions-node@main'
-        - 'percebus/github-actions-npm@main'
-    '.github/workflows/dependency-review.yml': []
+    '.github/workflows/github.yml': []
+    '.github/workflows/javascript.yml': []
+    '.github/workflows/prettier-check.yml': []
     '.github/workflows/pull_request.yml': []
-    '.github/workflows/run_cmd.yml':
-        - 'percebus/github-actions-common@main'
-        - 'percebus/github-actions-node@main'
-        - 'percebus/github-actions-npm@main'
-    '.github/workflows/run_script.yml':
-        - 'percebus/github-actions-common@main'
-        - 'percebus/github-actions-node@main'
-        - 'percebus/github-actions-npm@main'
     '.github/workflows/schedule_dependencies.yml': []
-    '.github/workflows/test.yml':
-        - 'percebus/github-actions-common@main'
-        - 'percebus/github-actions-node@main'
-        - 'percebus/github-actions-npm@main'
-        - 'percebus/github-actions-testing@main'
     '.github/workflows/test_actions__audit.yml':
         - 'percebus/github-actions-common@main'
         - 'percebus/github-actions-node@main'
@@ -34,10 +18,6 @@ workflows:
     '.github/workflows/test_workflows__run_cmd.yml': []
     '.github/workflows/test_workflows__run_script.yml': []
     '.github/workflows/test_workflows__test.yml': []
-    '.github/workflows/update.yml':
-        - 'percebus/github-actions-common@main'
-        - 'percebus/github-actions-node@main'
-        - 'peter-evans/create-pull-request@v8.1.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -46,7 +26,7 @@ dependencies:
         repo_id: 197814629
     'actions/setup-node@v7':
         ref: 'v7'
-        commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
     'dorny/test-reporter@v2.5.0':
@@ -61,21 +41,21 @@ dependencies:
         repo_id: 290227969
     'percebus/github-actions-common@main':
         ref: 'main'
-        commit: 'sha1-f11aa2511fe564f0aab6d5b1d3138c71ede62786'
+        commit: 'sha1-d5f6e6b0da1039b7f33794b0669f6bcf6543cb65'
         owner_id: 5483088
         repo_id: 909365451
         uses:
             - 'actions/checkout@v7.0.1'
     'percebus/github-actions-node@main':
         ref: 'main'
-        commit: 'sha1-d0db80ec1c856ef6d7609c65f525bfc780f876d3'
+        commit: 'sha1-aa2b3aed0e3719f55828b7de16f7955d5a31139e'
         owner_id: 5483088
         repo_id: 909184502
         uses:
             - 'actions/setup-node@v7'
     'percebus/github-actions-npm@main':
         ref: 'main'
-        commit: 'sha1-ed0e10aa88e5bf66f1696052c7c2a764c5c1e9ff'
+        commit: 'sha1-6009681a739e5ec31f23cc55dc894fca4f9bbde4'
         owner_id: 5483088
         repo_id: 909389358
     'percebus/github-actions-testing@main':

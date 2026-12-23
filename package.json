@@ -4,7 +4,7 @@
   "description": "GitHub re-usable workflows & actions",
   "scripts": {
     "echo": "echo '.'",
-    "_prettier": "prettier .",
+    "_prettier": "npx prettier@latest .",
     "prettier:write": "npm run _prettier -- --write",
     "prettier:check": "npm run _prettier -- --check",
     "jest:ci": "jest --ci",
@@ -35,7 +35,6 @@
   "homepage": "https://github.com/percebus/github-actions-npm#readme",
   "devDependencies": {
     "jest": "^29.7.0",
-    "jest-junit": "^17.0.0",
-    "prettier": "^3.10.1"
+    "jest-junit": "^17.0.0"
   }
 }

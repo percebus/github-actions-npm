@@ -1,8 +1,11 @@
-name: "[C]ontinuous [I]ntegration"
+name: GitHub actions & workflows
 
 on:
   workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
   pull_request:
+    paths:
+      - .github/workflows/github.yml
+      - .github/workflows/**
   push:
     branches:
       - main
@@ -10,34 +13,19 @@ on:
 concurrency:
   group: ${{ github.ref }}-${{ github.workflow }}
   cancel-in-progress: ${{ github.ref_name != 'main' }}
+  queue: ${{ github.ref_name == 'main' && 'max' || 'single' }}
 
 permissions:
   contents: read
 
 jobs:
-  lint:
-    name: npm
-    uses: ./.github/workflows/run_script.yml
-    permissions:
-      contents: read
-    with:
-      script: lint
-
   codeQL:
-    needs: lint
     permissions:
       actions: read
       contents: read
       security-events: write
 
-    strategy:
-      fail-fast: false
-      matrix:
-        language:
-          - actions
-          - javascript
-
-    uses: percebus/github-actions-compliance/.github/workflows/codeql_analyze.yml@main
     name: CodeQL analyze
+    uses: percebus/github-actions-compliance/.github/workflows/codeql_analyze.yml@main
     with:
-      language: ${{ matrix.language }}
+      language: actions

@@ -1,0 +1,40 @@
+name: JavaScript
+
+on:
+  workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
+  pull_request:
+    paths:
+      - .github/workflows/javascript.yml
+      - "*.js"
+      - node/**
+      - node/**/*.js
+      - __tests__/**
+      - __tests__/**/*.js
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: ${{ github.ref }}-${{ github.workflow }}
+  cancel-in-progress: ${{ github.ref_name != 'main' }}
+  queue: ${{ github.ref_name == 'main' && 'max' || 'single' }}
+
+permissions:
+  contents: read
+
+jobs:
+  npm_test:
+    name: npm
+    uses: ./.github/workflows/run_script.yml
+
+  codeQL:
+    needs: npm_test
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+
+    uses: percebus/github-actions-compliance/.github/workflows/codeql_analyze.yml@main
+    name: CodeQL analyze
+    with:
+      language: javascript
