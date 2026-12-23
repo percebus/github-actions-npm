@@ -1,9 +1,13 @@
 # github-actions-npm
 
-[![[C]ontinuous [I]ntegration](https://github.com/percebus/github-actions-npm/actions/workflows/always.yml/badge.svg)](https://github.com/percebus/github-actions-npm/actions/workflows/always.yml)
-[![Pull Request](https://github.com/percebus/github-actions-npm/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/github-actions-npm/actions/workflows/pull_request.yml)
-
 [`LICENSE`](./LICENSE)
+
+- Pull Requests
+  - [![Pull Request](https://github.com/percebus/github-actions-npm/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/github-actions-npm/actions/workflows/pull_request.yml)
+- any
+  - [![prettier --check](https://github.com/percebus/github-actions-npm/actions/workflows/prettier-check.yml/badge.svg)](https://github.com/percebus/github-actions-npm/actions/workflows/prettier-check.yml)
+  - [![JavaScript](https://github.com/percebus/github-actions-npm/actions/workflows/javascript.yml/badge.svg)](https://github.com/percebus/github-actions-npm/actions/workflows/javascript.yml)
+  - [![GitHub actions & workflows](https://github.com/percebus/github-actions-npm/actions/workflows/github.yml/badge.svg)](https://github.com/percebus/github-actions-npm/actions/workflows/github.yml)
 
 ## GitHub
 
