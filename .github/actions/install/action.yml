@@ -32,4 +32,4 @@ runs:
 
     - name: ls ./node_modules
       shell: bash
-      run: ls ${{ inputs.ls_options }} ${{ inputs.working-directory }}/node_modules
+      run: ls ${{ inputs.ls_options }} ${{ inputs.working-directory }}/node_modules || echo "::warning::node_modules is empty!"

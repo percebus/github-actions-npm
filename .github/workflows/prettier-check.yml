@@ -1,0 +1,21 @@
+name: prettier --check
+
+on:
+  workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
+  pull_request:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: ${{ github.ref }}-${{ github.workflow }}
+  cancel-in-progress: ${{ github.ref_name != 'main' }}
+  queue: ${{ github.ref_name == 'main' && 'max' || 'single' }}
+
+permissions:
+  contents: read
+
+jobs:
+  prettier-check:
+    name: prettier
+    uses: percebus/github-actions-prettier/.github/workflows/check.yml@main

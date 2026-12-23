@@ -2,7 +2,7 @@ version: 2
 updates:
   # Configuration for GitHub Actions
   - package-ecosystem: "github-actions"
-    directory: "/.github/"
+    directory: "/.github/workflows"
     schedule:
       interval: "weekly" # Options: daily, weekly, monthly
     cooldown:
