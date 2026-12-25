@@ -5,7 +5,7 @@
 - Pull Requests
   - [![Pull Request](https://github.com/percebus/github-actions-npm/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/github-actions-npm/actions/workflows/pull_request.yml)
 - any
-  - [![prettier --check](https://github.com/percebus/github-actions-npm/actions/workflows/prettier-check.yml/badge.svg)](https://github.com/percebus/github-actions-npm/actions/workflows/prettier-check.yml)
+  - [![prettier](https://github.com/percebus/github-actions-npm/actions/workflows/prettier-check.yml/badge.svg)](https://github.com/percebus/github-actions-npm/actions/workflows/prettier-check.yml)
   - [![JavaScript](https://github.com/percebus/github-actions-npm/actions/workflows/javascript.yml/badge.svg)](https://github.com/percebus/github-actions-npm/actions/workflows/javascript.yml)
   - [![GitHub actions & workflows](https://github.com/percebus/github-actions-npm/actions/workflows/github.yml/badge.svg)](https://github.com/percebus/github-actions-npm/actions/workflows/github.yml)
 
